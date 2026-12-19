@@ -18,7 +18,7 @@ export const jobLogSchema = z.object({
   ts: z.number(),
   level: z.enum(["debug", "info", "warn", "error"]),
   message: z.string(),
-  metadata: z.record(z.unknown()).optional(),
+  metadata: z.record(z.string(), z.unknown()).optional(),
 });
 
 export type JobProgress = z.infer<typeof jobProgressSchema>;

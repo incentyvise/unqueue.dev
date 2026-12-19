@@ -21,12 +21,12 @@
     "@unqueue/redis": "workspace:*",
     "@unqueue/shared": "workspace:*",
     "@unqueue/validators": "workspace:*",
-    "drizzle-orm": "^0.44.7"
+    "drizzle-orm": "^0.45.4"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@unqueue/config": "workspace:*",
-    "typescript": "^5.9.3",
-    "vitest": "^3.2.4"
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   }
 }

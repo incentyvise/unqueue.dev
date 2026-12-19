@@ -31,24 +31,24 @@
     "dev": "tsc --watch"
   },
   "dependencies": {
-    "@orpc/client": "^1.14.5",
-    "@orpc/experimental-pino": "^1.14.5",
-    "@orpc/server": "1.14.5",
-    "@orpc/tanstack-query": "^1.14.5",
-    "@tanstack/react-query": "^5.100.14",
+    "@orpc/client": "^1.17.3",
+    "@orpc/experimental-pino": "^1.17.3",
+    "@orpc/server": "^1.17.3",
+    "@orpc/tanstack-query": "^1.17.3",
+    "@tanstack/react-query": "^5.108.4",
     "@unqueue/db": "workspace:*",
     "@unqueue/logger": "workspace:*",
     "@unqueue/services": "workspace:*",
     "@unqueue/shared": "workspace:*",
     "@unqueue/validators": "workspace:*",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
-    "@types/react": "^19.2.15",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@unqueue/config": "workspace:*",
-    "react": "^19.2.6",
-    "typescript": "^5.9.3"
+    "react": "^19.3.1",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
     "react": "^19.0.0"

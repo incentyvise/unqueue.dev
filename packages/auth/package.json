@@ -16,14 +16,14 @@
   "dependencies": {
     "@unqueue/db": "workspace:*",
     "@unqueue/shared": "workspace:*",
-    "better-auth": "^1.6.11",
-    "drizzle-orm": "^0.44.7",
-    "nodemailer": "^7.0.13"
+    "better-auth": "^1.7.29",
+    "drizzle-orm": "^0.45.4",
+    "nodemailer": "^10.6.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
-    "@types/nodemailer": "^6.4.23",
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
     "@unqueue/config": "workspace:*",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   }
 }

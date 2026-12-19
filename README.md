@@ -18,7 +18,7 @@ Realtime operational dashboard for BullMQ. AGPL-3.0 licensed.
 
 ## Requirements
 
-- Node.js 24+
+- Node.js 26.15.1+
 - pnpm 11+
 - [Doppler CLI](https://docs.doppler.com/docs/install-cli)
 - PostgreSQL 18+ (`DATABASE_URL`)

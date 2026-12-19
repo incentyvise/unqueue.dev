@@ -2,7 +2,9 @@ import { describe, expect, it, vi } from "vitest";
 
 const { close, Queue } = vi.hoisted(() => {
   const close = vi.fn().mockResolvedValue(undefined);
-  const Queue = vi.fn().mockImplementation(() => ({ close }));
+  const Queue = vi.fn().mockImplementation(function () {
+    return { close };
+  });
   return { close, Queue };
 });
 

@@ -1,11 +1,11 @@
 import { useState } from "react";
 import {
-  GithubIcon,
   MenuIcon,
   MoonIcon,
   SunIcon,
   XIcon,
 } from "lucide-react";
+import { GithubIcon } from "./github-icon";
 import { LogoQueueLinesIcon } from "@/components/logo-options";
 import { ThemeProvider, useTheme, type Theme } from "@/lib/theme";
 

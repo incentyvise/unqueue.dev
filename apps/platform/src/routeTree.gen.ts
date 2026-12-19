@@ -9,49 +9,29 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as VerifyEmailRouteImport } from './routes/verify-email'
-import { Route as SignupRouteImport } from './routes/signup'
-import { Route as ResetPasswordRouteImport } from './routes/reset-password'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
-import { Route as WorkspaceIdRouteImport } from './routes/$workspaceId'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as InviteTokenRouteImport } from './routes/invite/$token'
-import { Route as WorkspaceIdConnectionsRouteImport } from './routes/$workspaceId/connections'
-import { Route as WorkspaceIdBookmarksRouteImport } from './routes/$workspaceId/bookmarks'
+import { Route as WorkspaceIdRouteImport } from './routes/$workspaceId'
+import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as SignupRouteImport } from './routes/signup'
+import { Route as VerifyEmailRouteImport } from './routes/verify-email'
 import { Route as WorkspaceIdEnvironmentIdRouteImport } from './routes/$workspaceId/$environmentId'
-import { Route as WorkspaceIdSettingsIndexRouteImport } from './routes/$workspaceId/settings/index'
+import { Route as WorkspaceIdBookmarksRouteImport } from './routes/$workspaceId/bookmarks'
+import { Route as WorkspaceIdConnectionsRouteImport } from './routes/$workspaceId/connections'
+import { Route as InviteTokenRouteImport } from './routes/invite/$token'
 import { Route as WorkspaceIdEnvironmentIdIndexRouteImport } from './routes/$workspaceId/$environmentId/index'
-import { Route as WorkspaceIdSettingsMembersRouteImport } from './routes/$workspaceId/settings/members'
-import { Route as WorkspaceIdSettingsEnvironmentsRouteImport } from './routes/$workspaceId/settings/environments'
-import { Route as WorkspaceIdSettingsAlertsRouteImport } from './routes/$workspaceId/settings/alerts'
 import { Route as WorkspaceIdEnvironmentIdStatsRouteImport } from './routes/$workspaceId/$environmentId/stats'
+import { Route as WorkspaceIdSettingsIndexRouteImport } from './routes/$workspaceId/settings/index'
+import { Route as WorkspaceIdSettingsAlertsRouteImport } from './routes/$workspaceId/settings/alerts'
+import { Route as WorkspaceIdSettingsEnvironmentsRouteImport } from './routes/$workspaceId/settings/environments'
+import { Route as WorkspaceIdSettingsMembersRouteImport } from './routes/$workspaceId/settings/members'
 import { Route as WorkspaceIdEnvironmentIdQueuesIndexRouteImport } from './routes/$workspaceId/$environmentId/queues/index'
 import { Route as WorkspaceIdEnvironmentIdQueuesQueueNameRouteImport } from './routes/$workspaceId/$environmentId/queues/$queueName'
 
-const VerifyEmailRoute = VerifyEmailRouteImport.update({
-  id: '/verify-email',
-  path: '/verify-email',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SignupRoute = SignupRouteImport.update({
-  id: '/signup',
-  path: '/signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ResetPasswordRoute = ResetPasswordRouteImport.update({
-  id: '/reset-password',
-  path: '/reset-password',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
-  id: '/forgot-password',
-  path: '/forgot-password',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorkspaceIdRoute = WorkspaceIdRouteImport.update({
@@ -59,25 +39,30 @@ const WorkspaceIdRoute = WorkspaceIdRouteImport.update({
   path: '/$workspaceId',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
+  id: '/forgot-password',
+  path: '/forgot-password',
   getParentRoute: () => rootRouteImport,
 } as any)
-const InviteTokenRoute = InviteTokenRouteImport.update({
-  id: '/invite/$token',
-  path: '/invite/$token',
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WorkspaceIdConnectionsRoute = WorkspaceIdConnectionsRouteImport.update({
-  id: '/connections',
-  path: '/connections',
-  getParentRoute: () => WorkspaceIdRoute,
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const WorkspaceIdBookmarksRoute = WorkspaceIdBookmarksRouteImport.update({
-  id: '/bookmarks',
-  path: '/bookmarks',
-  getParentRoute: () => WorkspaceIdRoute,
+const SignupRoute = SignupRouteImport.update({
+  id: '/signup',
+  path: '/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VerifyEmailRoute = VerifyEmailRouteImport.update({
+  id: '/verify-email',
+  path: '/verify-email',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const WorkspaceIdEnvironmentIdRoute =
   WorkspaceIdEnvironmentIdRouteImport.update({
@@ -85,28 +70,37 @@ const WorkspaceIdEnvironmentIdRoute =
     path: '/$environmentId',
     getParentRoute: () => WorkspaceIdRoute,
   } as any)
-const WorkspaceIdSettingsIndexRoute =
-  WorkspaceIdSettingsIndexRouteImport.update({
-    id: '/settings/',
-    path: '/settings/',
-    getParentRoute: () => WorkspaceIdRoute,
-  } as any)
+const WorkspaceIdBookmarksRoute = WorkspaceIdBookmarksRouteImport.update({
+  id: '/bookmarks',
+  path: '/bookmarks',
+  getParentRoute: () => WorkspaceIdRoute,
+} as any)
+const WorkspaceIdConnectionsRoute = WorkspaceIdConnectionsRouteImport.update({
+  id: '/connections',
+  path: '/connections',
+  getParentRoute: () => WorkspaceIdRoute,
+} as any)
+const InviteTokenRoute = InviteTokenRouteImport.update({
+  id: '/invite/$token',
+  path: '/invite/$token',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WorkspaceIdEnvironmentIdIndexRoute =
   WorkspaceIdEnvironmentIdIndexRouteImport.update({
     id: '/',
     path: '/',
     getParentRoute: () => WorkspaceIdEnvironmentIdRoute,
   } as any)
-const WorkspaceIdSettingsMembersRoute =
-  WorkspaceIdSettingsMembersRouteImport.update({
-    id: '/settings/members',
-    path: '/settings/members',
-    getParentRoute: () => WorkspaceIdRoute,
+const WorkspaceIdEnvironmentIdStatsRoute =
+  WorkspaceIdEnvironmentIdStatsRouteImport.update({
+    id: '/stats',
+    path: '/stats',
+    getParentRoute: () => WorkspaceIdEnvironmentIdRoute,
   } as any)
-const WorkspaceIdSettingsEnvironmentsRoute =
-  WorkspaceIdSettingsEnvironmentsRouteImport.update({
-    id: '/settings/environments',
-    path: '/settings/environments',
+const WorkspaceIdSettingsIndexRoute =
+  WorkspaceIdSettingsIndexRouteImport.update({
+    id: '/settings/',
+    path: '/settings/',
     getParentRoute: () => WorkspaceIdRoute,
   } as any)
 const WorkspaceIdSettingsAlertsRoute =
@@ -115,11 +109,17 @@ const WorkspaceIdSettingsAlertsRoute =
     path: '/settings/alerts',
     getParentRoute: () => WorkspaceIdRoute,
   } as any)
-const WorkspaceIdEnvironmentIdStatsRoute =
-  WorkspaceIdEnvironmentIdStatsRouteImport.update({
-    id: '/stats',
-    path: '/stats',
-    getParentRoute: () => WorkspaceIdEnvironmentIdRoute,
+const WorkspaceIdSettingsEnvironmentsRoute =
+  WorkspaceIdSettingsEnvironmentsRouteImport.update({
+    id: '/settings/environments',
+    path: '/settings/environments',
+    getParentRoute: () => WorkspaceIdRoute,
+  } as any)
+const WorkspaceIdSettingsMembersRoute =
+  WorkspaceIdSettingsMembersRouteImport.update({
+    id: '/settings/members',
+    path: '/settings/members',
+    getParentRoute: () => WorkspaceIdRoute,
   } as any)
 const WorkspaceIdEnvironmentIdQueuesIndexRoute =
   WorkspaceIdEnvironmentIdQueuesIndexRouteImport.update({
@@ -275,39 +275,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/verify-email': {
-      id: '/verify-email'
-      path: '/verify-email'
-      fullPath: '/verify-email'
-      preLoaderRoute: typeof VerifyEmailRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/signup': {
-      id: '/signup'
-      path: '/signup'
-      fullPath: '/signup'
-      preLoaderRoute: typeof SignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/reset-password': {
-      id: '/reset-password'
-      path: '/reset-password'
-      fullPath: '/reset-password'
-      preLoaderRoute: typeof ResetPasswordRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/forgot-password': {
-      id: '/forgot-password'
-      path: '/forgot-password'
-      fullPath: '/forgot-password'
-      preLoaderRoute: typeof ForgotPasswordRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$workspaceId': {
@@ -317,25 +289,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkspaceIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/forgot-password': {
+      id: '/forgot-password'
+      path: '/forgot-password'
+      fullPath: '/forgot-password'
+      preLoaderRoute: typeof ForgotPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/invite/$token': {
-      id: '/invite/$token'
-      path: '/invite/$token'
-      fullPath: '/invite/$token'
-      preLoaderRoute: typeof InviteTokenRouteImport
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/$workspaceId/connections': {
-      id: '/$workspaceId/connections'
-      path: '/connections'
-      fullPath: '/$workspaceId/connections'
-      preLoaderRoute: typeof WorkspaceIdConnectionsRouteImport
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/signup': {
+      id: '/signup'
+      path: '/signup'
+      fullPath: '/signup'
+      preLoaderRoute: typeof SignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/verify-email': {
+      id: '/verify-email'
+      path: '/verify-email'
+      fullPath: '/verify-email'
+      preLoaderRoute: typeof VerifyEmailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$workspaceId/$environmentId': {
+      id: '/$workspaceId/$environmentId'
+      path: '/$environmentId'
+      fullPath: '/$workspaceId/$environmentId'
+      preLoaderRoute: typeof WorkspaceIdEnvironmentIdRouteImport
       parentRoute: typeof WorkspaceIdRoute
     }
     '/$workspaceId/bookmarks': {
@@ -345,19 +338,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkspaceIdBookmarksRouteImport
       parentRoute: typeof WorkspaceIdRoute
     }
-    '/$workspaceId/$environmentId': {
-      id: '/$workspaceId/$environmentId'
-      path: '/$environmentId'
-      fullPath: '/$workspaceId/$environmentId'
-      preLoaderRoute: typeof WorkspaceIdEnvironmentIdRouteImport
+    '/$workspaceId/connections': {
+      id: '/$workspaceId/connections'
+      path: '/connections'
+      fullPath: '/$workspaceId/connections'
+      preLoaderRoute: typeof WorkspaceIdConnectionsRouteImport
       parentRoute: typeof WorkspaceIdRoute
     }
-    '/$workspaceId/settings/': {
-      id: '/$workspaceId/settings/'
-      path: '/settings'
-      fullPath: '/$workspaceId/settings/'
-      preLoaderRoute: typeof WorkspaceIdSettingsIndexRouteImport
-      parentRoute: typeof WorkspaceIdRoute
+    '/invite/$token': {
+      id: '/invite/$token'
+      path: '/invite/$token'
+      fullPath: '/invite/$token'
+      preLoaderRoute: typeof InviteTokenRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/$workspaceId/$environmentId/': {
       id: '/$workspaceId/$environmentId/'
@@ -366,18 +359,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkspaceIdEnvironmentIdIndexRouteImport
       parentRoute: typeof WorkspaceIdEnvironmentIdRoute
     }
-    '/$workspaceId/settings/members': {
-      id: '/$workspaceId/settings/members'
-      path: '/settings/members'
-      fullPath: '/$workspaceId/settings/members'
-      preLoaderRoute: typeof WorkspaceIdSettingsMembersRouteImport
-      parentRoute: typeof WorkspaceIdRoute
+    '/$workspaceId/$environmentId/stats': {
+      id: '/$workspaceId/$environmentId/stats'
+      path: '/stats'
+      fullPath: '/$workspaceId/$environmentId/stats'
+      preLoaderRoute: typeof WorkspaceIdEnvironmentIdStatsRouteImport
+      parentRoute: typeof WorkspaceIdEnvironmentIdRoute
     }
-    '/$workspaceId/settings/environments': {
-      id: '/$workspaceId/settings/environments'
-      path: '/settings/environments'
-      fullPath: '/$workspaceId/settings/environments'
-      preLoaderRoute: typeof WorkspaceIdSettingsEnvironmentsRouteImport
+    '/$workspaceId/settings/': {
+      id: '/$workspaceId/settings/'
+      path: '/settings'
+      fullPath: '/$workspaceId/settings/'
+      preLoaderRoute: typeof WorkspaceIdSettingsIndexRouteImport
       parentRoute: typeof WorkspaceIdRoute
     }
     '/$workspaceId/settings/alerts': {
@@ -387,12 +380,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkspaceIdSettingsAlertsRouteImport
       parentRoute: typeof WorkspaceIdRoute
     }
-    '/$workspaceId/$environmentId/stats': {
-      id: '/$workspaceId/$environmentId/stats'
-      path: '/stats'
-      fullPath: '/$workspaceId/$environmentId/stats'
-      preLoaderRoute: typeof WorkspaceIdEnvironmentIdStatsRouteImport
-      parentRoute: typeof WorkspaceIdEnvironmentIdRoute
+    '/$workspaceId/settings/environments': {
+      id: '/$workspaceId/settings/environments'
+      path: '/settings/environments'
+      fullPath: '/$workspaceId/settings/environments'
+      preLoaderRoute: typeof WorkspaceIdSettingsEnvironmentsRouteImport
+      parentRoute: typeof WorkspaceIdRoute
+    }
+    '/$workspaceId/settings/members': {
+      id: '/$workspaceId/settings/members'
+      path: '/settings/members'
+      fullPath: '/$workspaceId/settings/members'
+      preLoaderRoute: typeof WorkspaceIdSettingsMembersRouteImport
+      parentRoute: typeof WorkspaceIdRoute
     }
     '/$workspaceId/$environmentId/queues/': {
       id: '/$workspaceId/$environmentId/queues/'

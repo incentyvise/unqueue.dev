@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useForm } from "@tanstack/react-form";
-import { ArrowRightIcon, GithubIcon } from "lucide-react";
+import { ArrowRightIcon } from "lucide-react";
+import { GithubIcon } from "./github-icon";
 import { env } from "@/lib/env";
 
 type WaitlistValues = {
