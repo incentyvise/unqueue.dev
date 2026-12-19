@@ -275,7 +275,9 @@ function QueuePage() {
     () => jobsQuery.data?.pages.flat() ?? [],
     [jobsQuery.data],
   );
-  const jobs = isSearching ? (searchQuery.data?.jobs ?? []) : listedJobs;
+  const searchedJobs = searchQuery.data?.jobs ?? [];
+  const jobs: ((typeof searchedJobs)[number] | (typeof listedJobs)[number])[] =
+    isSearching ? searchedJobs : listedJobs;
   const knownJobNames = useMemo(
     () => [...new Set(listedJobs.map((job) => job.name))].sort(),
     [listedJobs],

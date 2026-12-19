@@ -10,9 +10,9 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@hono/node-server": "^1.19.14",
-    "@orpc/experimental-pino": "^1.14.5",
-    "@orpc/server": "1.14.5",
+    "@hono/node-server": "^2.1.11",
+    "@orpc/experimental-pino": "^1.17.3",
+    "@orpc/server": "^1.17.3",
     "@unqueue/auth": "workspace:*",
     "@unqueue/bullmq": "workspace:*",
     "@unqueue/db": "workspace:*",
@@ -22,19 +22,19 @@
     "@unqueue/services": "workspace:*",
     "@unqueue/shared": "workspace:*",
     "@unqueue/validators": "workspace:*",
-    "better-auth": "^1.6.11",
-    "bullmq": "^5.77.6",
+    "better-auth": "^1.7.29",
+    "bullmq": "^5.81.5",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
     "ioredis": "^5.11.1",
-    "drizzle-orm": "^0.44.7",
-    "hono": "^4.12.23",
-    "socket.io": "^4.8.3",
-    "zod": "^3.25.76"
+    "socket.io": "^4.8.4",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@unqueue/config": "workspace:*",
-    "tsx": "^4.22.3",
-    "typescript": "^5.9.3",
-    "vitest": "^3.2.4"
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   }
 }

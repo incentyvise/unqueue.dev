@@ -21,13 +21,13 @@
   },
   "dependencies": {
     "@unqueue/shared": "workspace:*",
-    "drizzle-orm": "^0.44.7",
-    "postgres": "^3.4.9"
+    "drizzle-orm": "^0.45.4",
+    "postgres": "^4.2.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@unqueue/config": "workspace:*",
-    "drizzle-kit": "^0.31.10",
-    "typescript": "^5.9.3"
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^6.0.3"
   }
 }

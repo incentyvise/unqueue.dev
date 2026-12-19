@@ -1,7 +1,6 @@
 {
   "extends": "@unqueue/config/typescript/react",
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"]
     }

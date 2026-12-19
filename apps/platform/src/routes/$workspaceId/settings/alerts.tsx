@@ -403,7 +403,7 @@ function CreateAlertForm({
         .safeParse(value);
 
       if (!parsed.success) {
-        setFormError(parsed.error.errors[0]?.message ?? "Invalid form values");
+        setFormError(parsed.error.issues[0]?.message ?? "Invalid form values");
         return;
       }
 

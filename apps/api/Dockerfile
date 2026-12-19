@@ -3,7 +3,7 @@
 
 # syntax=docker/dockerfile:1
 
-FROM node:26-bookworm-slim AS base
+FROM node:26.15.1-bookworm-slim AS base
 RUN apt-get update \
   && apt-get install -y --no-install-recommends ca-certificates \
   && rm -rf /var/lib/apt/lists/*
@@ -13,7 +13,7 @@ WORKDIR /app
 
 FROM base AS pruner
 COPY . .
-RUN npm install -g turbo@2.9.15
+RUN npm install -g turbo@2.11.13
 RUN turbo prune @unqueue/api --docker --out-dir=out
 
 FROM base AS builder
@@ -27,7 +27,7 @@ ENV NODE_ENV=production
 RUN pnpm exec turbo run build --filter=@unqueue/api \
   && pnpm --filter @unqueue/api deploy --prod /deploy
 
-FROM node:26-bookworm-slim AS runner
+FROM node:26.15.1-bookworm-slim AS runner
 RUN apt-get update \
   && apt-get install -y --no-install-recommends dumb-init \
   && rm -rf /var/lib/apt/lists/*

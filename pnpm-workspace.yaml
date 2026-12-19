@@ -8,7 +8,11 @@ minimumReleaseAgeStrict: true
 
 overrides:
   ioredis: ^5.11.1
-  "@orpc/server": 1.14.5
+  "@orpc/server": ^1.17.3
+  # GHSA: ws < 8.23.0 memory exhaustion; engine.io-client still resolves an older ws.
+  "engine.io-client>ws": ^8.23.0
+  # starlight-theme-nova mixes satteri 0.10 and 0.11 types, which breaks tsc.
+  satteri: ^0.11.7
 
 allowBuilds:
   esbuild: true

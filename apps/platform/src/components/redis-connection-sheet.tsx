@@ -221,7 +221,7 @@ function RedisConnectionForm({
 
       const parsed = redisFormSchema.safeParse(value);
       if (!parsed.success) {
-        setFormError(parsed.error.errors[0]?.message ?? "Invalid form values");
+        setFormError(parsed.error.issues[0]?.message ?? "Invalid form values");
         return;
       }
 
@@ -286,7 +286,7 @@ function RedisConnectionForm({
     if (!parsed.success) {
       setTestResult({
         ok: false,
-        message: parsed.error.errors[0]?.message ?? "Fix form errors first",
+        message: parsed.error.issues[0]?.message ?? "Fix form errors first",
       });
       return;
     }

@@ -1,4 +1,4 @@
-import { GithubIcon } from "lucide-react";
+import { GithubIcon } from "./github-icon";
 
 export function OpenSourceSection() {
   return (
